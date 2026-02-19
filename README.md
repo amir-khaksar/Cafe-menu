@@ -40,8 +40,8 @@ Users can filter menu items by category (Breakfast, Lunch, Shakes) using dynamic
 ## 🛠️ Installation
 
 ```bash
-git clone https://github.com/your-username/your-repo-name.git
-cd your-repo-name
+git clone https://github.com/amir-khaksar/Cafe-menu.git
+cd Cafe-menu
 npm install
 npm run dev
 ```
